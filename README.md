@@ -1,4 +1,4 @@
-# liquidcooling.fyi
+# Liquid Cooling
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-liquidcooling.fyi is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://liquidcooling.fyi/
+Liquidcooling.fyi aggregates and lists liquid‑cooling vendors for AI data centers, providing a comprehensive directory of technologies such as direct‑to‑chip cold plates, CDUs, immersion cooling, rear‑door heat exchangers, and data‑hall design solutions. The site offers searchable listings, vendor details, and contact information to help data‑center operators evaluate cooling options for high‑performance computing workloads.
+
+**Areas:** Company · LiquidCooling · AIDataCenters · VendorDirectory · CoolingTechnology
+
+## Liquid Cooling on APIs.io
+
+Everything profiled for Liquid Cooling is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/liquidcooling-fyi/](https://apis.io/providers/liquidcooling-fyi/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Liquid Cooling API](https://apis.io/apis/liquidcooling-fyi/liquid-cooling-api/) — Read vendors from Liquid Cooling. No key is needed.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Liquid Cooling Agentic Access](https://apis.io/agentic-access/liquidcooling-fyi/liquidcooling-fyi-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Liquidcooling Fyi Context](https://apis.io/jsonld/liquidcooling-fyi/liquidcooling-fyi-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Liquid Cooling API Rules](https://apis.io/rules/liquidcooling-fyi/liquidcooling-fyi-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Liquid Cooling Domain Security](https://apis.io/security/liquidcooling-fyi/liquidcooling-fyi-domain-security/)
+- [Liquid Cooling Vulnerability Disclosure](https://apis.io/security/liquidcooling-fyi/liquidcooling-fyi-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Liquid Cooling Plans Pricing](https://apis.io/plans/liquidcooling-fyi/liquidcooling-fyi-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://liquidcooling.fyi/)
+- [Documentation](https://liquidcooling.fyi/guides)
+- [Pricing](https://liquidcooling.fyi/pricing)
+- [Support](https://liquidcooling.fyi/support)
+- [Terms of service](https://liquidcooling.fyi/terms)
+- [Privacy policy](https://liquidcooling.fyi/privacy)
+
+## API Evangelist rating
+
+**Kin Score 37.2** — thin · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 7.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 23.3 |
+| Access clarity | 48.5 |
+
+**Agent readiness 20.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 25.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/liquidcooling-fyi/](https://apis.io/providers/liquidcooling-fyi/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Liquid Cooling: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/liquidcooling-fyi/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
